@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐾 Pet Health Tracker — Full Stack App
 
 > Spring Boot 3 + React 18 + MySQL | Ready to run in 3 steps
@@ -114,3 +115,7 @@ PetHealthTracker/
 
 1. Open `frontend/` folder in VS Code
 2. Open terminal → `npm install && npm run dev`
+=======
+# pethealthcare
+an application for pets health management
+>>>>>>> 94a2a8095beb063e6c6390a5c3d7a65531f7c26c
